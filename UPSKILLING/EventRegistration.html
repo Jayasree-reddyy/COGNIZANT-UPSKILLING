@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration Form</title>
+
+    <style>
+        form {
+            width: 300px;
+            border: 1px solid black;
+            padding: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+    </style>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").value =
+                "Registration submitted successfully!";
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Event Registration Form</h2>
+
+    <form onsubmit="showMessage(); return false;">
+
+        Name:
+        <input type="text" placeholder="Enter your name"
+               required autofocus>
+
+        Email:
+        <input type="email" placeholder="Enter your email"
+               required>
+
+        Event Date:
+        <input type="date" required>
+
+        Event Type:
+        <select required>
+            <option value="">Select Event</option>
+            <option>Tree Plantation</option>
+            <option>Blood Donation</option>
+            <option>Cultural Fest</option>
+        </select>
+
+        Message:
+        <textarea placeholder="Enter your message"
+                  required></textarea>
+
+        <input type="submit" value="Register">
+
+        <br><br>
+
+        <output id="result"></output>
+
+    </form>
+
+</body>
+</html>

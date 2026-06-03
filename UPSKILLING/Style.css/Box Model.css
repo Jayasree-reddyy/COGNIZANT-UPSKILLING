@@ -1,0 +1,25 @@
+
+.eventCard {
+    border: 2px solid navy;
+    padding: 20px;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+.selectedField:focus {
+    outline: 3px solid green;
+}
+
+.hiddenBox {
+    visibility: hidden;
+    border: 1px solid red;
+    padding: 10px;
+    margin: 10px;
+}
+
+.noneBox {
+    display: none;
+    border: 1px solid blue;
+    padding: 10px;
+    margin: 10px;
+}

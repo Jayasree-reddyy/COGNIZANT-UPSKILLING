@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.eventCard {
+    width: 50%;
+    border: 1px solid gray;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+@media screen and (max-width: 768px) {
+    .eventCard {
+        width: 90%;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Feedback</title>
+
+    <script>
+        function validatePhone() {
+            var phone = document.getElementById("phone").value;
+
+            if (phone.length != 10) {
+                alert("Enter a valid 10-digit phone number");
+            }
+        }
+
+        function showFee() {
+            var fee = document.getElementById("event").value;
+            document.getElementById("fee").innerHTML =
+                "Event Fee: " + fee;
+        }
+
+        function confirmSubmit() {
+            alert("Feedback Submitted Successfully!");
+        }
+
+        function enlargeImage() {
+            document.getElementById("img").width = 300;
+            document.getElementById("img").height = 200;
+        }
+
+        function countChars() {
+            var text =
+                document.getElementById("feedback").value;
+            document.getElementById("count").innerHTML =
+                "Characters: " + text.length;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Event Feedback Form</h2>
+
+    Phone Number:
+    <input type="text" id="phone" onblur="validatePhone()">
+    <br><br>
+
+    Select Event:
+    <select id="event" onchange="showFee()">
+        <option value="">Choose Event</option>
+        <option value="100">Tree Plantation</option>
+        <option value="200">Blood Donation</option>
+        <option value="300">Cultural Fest</option>
+    </select>
+
+    <p id="fee"></p>
+
+    <img src="event.jpg" id="img" width="150" height="100"
+         ondblclick="enlargeImage()">
+
+    <p>Double-click the image to enlarge it.</p>
+
+    Feedback:
+    <br>
+    <textarea id="feedback"
+              onkeyup="countChars()"></textarea>
+
+    <p id="count">Characters: 0</p>
+
+    <button onclick="confirmSubmit()">
+        Submit
+    </button>
+
+</body>
+</html>
